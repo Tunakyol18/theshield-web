@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797621914|5439082';
+const CACHE_VERSION = '1797636492|8646229';
 /** @type {string} */
 const CACHE_PREFIX = 'TheShield-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
