@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797974478|53029678';
+const CACHE_VERSION = '1797976729|52330789';
 /** @type {string} */
 const CACHE_PREFIX = 'Arrowproof-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
